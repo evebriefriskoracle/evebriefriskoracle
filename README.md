@@ -2,7 +2,7 @@
 
 **On-chain rug-pull and risk checks for AI agents.** Send a token address (Ethereum, Base, BNB Chain, Optimism, Arbitrum, Polygon or Solana) or an EVM wallet and get back a structured risk verdict with on-chain evidence. You pay from $0.004 per check via [x402](https://x402.org): no account, no API key.
 
-[Agent card](https://oracle.evebrief.org/.well-known/agent-card.json) · [Methodology](https://oracle.evebrief.org/.well-known/methodology.json) · [Live demo](https://oracle.evebrief.org/demo/) · [Website](https://evebrief.org)
+[Agent card](https://oracle.evebrief.org/.well-known/agent-card.json) · [Methodology](https://oracle.evebrief.org/.well-known/methodology.json) · [Live demo](https://oracle.evebrief.org/demo/) · [Website](https://evebrief.org) · [X](https://x.com/EveBrief_ERO)
 
 ---
 

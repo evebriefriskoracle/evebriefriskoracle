@@ -1,6 +1,6 @@
 # EveBrief Risk Oracle (ERO)
 
-**On-chain rug-pull and risk checks for AI agents.** Send an EVM token or wallet address and get back a structured risk verdict with on-chain evidence. You pay $0.005 per check via [x402](https://x402.org): no account, no API key.
+**On-chain rug-pull and risk checks for AI agents.** Send a token address (Ethereum, Base, BNB Chain, Optimism, Arbitrum, Polygon or Solana) or an EVM wallet and get back a structured risk verdict with on-chain evidence. You pay from $0.004 per check via [x402](https://x402.org): no account, no API key.
 
 [Agent card](https://oracle.evebrief.org/.well-known/agent-card.json) · [Methodology](https://oracle.evebrief.org/.well-known/methodology.json) · [Live demo](https://oracle.evebrief.org/demo/) · [Website](https://evebrief.org)
 
@@ -16,8 +16,11 @@
 
 Verdicts are `none` · `low` · `high` · `critical`. A `critical` verdict requires on-chain proof. `none` means there is no record. It does not mean the address is safe.
 
-**Rug confirmation:** Base, Ethereum, BSC, Optimism (Uniswap V2/V3/V4, Aerodrome, Slipstream, PancakeSwap, SushiSwap, Biswap, Velodrome)
-**Flagged only:** Polygon, Arbitrum
+**Rug confirmation** (a money balance must show the buyers' loss):
+- **EVM:** Base, Ethereum, BSC, Optimism, Arbitrum (Uniswap V2/V3/V4, Aerodrome, Slipstream, PancakeSwap, SushiSwap, Biswap, Velodrome, Camelot)
+- **Solana:** Pump.fun, PumpSwap, Raydium, Meteora, Orca
+
+**Flagged only:** Polygon
 
 ## Try it free
 
@@ -49,7 +52,9 @@ An excerpt of the demo answer:
 }
 ```
 
-## Paid check: $0.005 per call via x402
+## Paid checks via x402
+
+Single checks (`rug_pull`, `rug_factory`, `copycat`, `copycat_factory`, `contract`) cost $0.004, the classic full check $0.005, the full package $0.017. Single checks and the package use `https://oracle.evebrief.org/v1/{xrpl|base|solana}/check/{check}`; the classic check uses the endpoints below.
 
 | Pay with | Endpoint |
 |---|---|
@@ -57,7 +62,7 @@ An excerpt of the demo answer:
 | USDC on Base | `POST https://oracle.evebrief.org/v1/base/check` |
 | USDC or USDT on Solana | `POST https://oracle.evebrief.org/v1/solana/check` (the facilitator pays the network fee) |
 
-Request body: `{"address": "0x…", "chain": "base", "deep": false}`. The `chain` field is optional; supported values are `eth`, `base`, `bsc`, `arb`, `op` and `polygon`.
+Request body: `{"address": "0x…", "chain": "base", "deep": false}`. The `chain` field is optional; supported values are `eth`, `base`, `bsc`, `arb`, `op`, `polygon` and `solana`.
 
 The first request returns `HTTP 402` with the payment terms. Your x402 client pays and repeats the request.
 

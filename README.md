@@ -17,10 +17,10 @@
 Verdicts are `none` · `low` · `high` · `critical`. A `critical` verdict requires on-chain proof. `none` means there is no record. It does not mean the address is safe.
 
 **Rug confirmation** (a money balance must show the buyers' loss):
-- **EVM:** Base, Ethereum, BSC, Optimism, Arbitrum (Uniswap V2/V3/V4, Aerodrome, Slipstream, PancakeSwap, SushiSwap, Biswap, Velodrome, Camelot)
+- **EVM:** Base, Ethereum, BSC, Optimism, Arbitrum, Polygon (Uniswap V2/V3/V4, Aerodrome, Slipstream, PancakeSwap, SushiSwap, Biswap, Velodrome, Camelot, QuickSwap)
 - **Solana:** Pump.fun, PumpSwap, Raydium, Meteora, Orca
 
-**Flagged only:** Polygon
+**Flagged only:** BSC pools on PancakeSwap Infinity and Uniswap V4
 
 ## Try it free
 
